@@ -1,0 +1,427 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4fbff;
+color:#333;
+}
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+background:#0099cc;
+z-index:1000;
+box-shadow:0 3px 12px rgba(0,0,0,.15);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ffe082;
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+url("pet-banner.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.hero-text{
+color:white;
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:58px;
+line-height:70px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.hero-text button{
+padding:15px 35px;
+border:none;
+background:#ff9800;
+color:white;
+font-size:18px;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+.hero-text button:hover{
+background:#f57c00;
+transform:translateY(-4px);
+}
+
+/* ===========================
+FEATURED PETS
+=========================== */
+
+.pets{
+padding:100px 8%;
+background:white;
+}
+
+.pets h2{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0099cc;
+}
+
+.pet-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.pet-card{
+background:#f4fbff;
+border-radius:15px;
+overflow:hidden;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.pet-card:hover{
+transform:translateY(-10px);
+}
+
+.pet-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.pet-card h3{
+margin-top:20px;
+font-size:25px;
+color:#0099cc;
+}
+
+.pet-card p{
+padding:15px;
+line-height:28px;
+}
+
+/* ===========================
+SERVICES
+=========================== */
+
+.services{
+padding:100px 8%;
+background:#e9f8ff;
+}
+
+.services h2{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0099cc;
+}
+
+.service-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.service-box{
+background:white;
+padding:35px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.service-box:hover{
+background:#0099cc;
+color:white;
+transform:scale(1.05);
+}
+
+.service-box i{
+font-size:45px;
+margin-bottom:20px;
+color:#ff9800;
+}
+
+.service-box:hover i{
+color:white;
+}
+
+.service-box h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.service-box p{
+line-height:28px;
+}
+/* ===========================
+REVIEWS
+=========================== */
+
+.reviews{
+padding:100px 8%;
+background:#ffffff;
+}
+
+.reviews h2{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#0099cc;
+}
+
+.review-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.review{
+background:#f4fbff;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.review:hover{
+transform:translateY(-8px);
+}
+
+.review h3{
+font-size:24px;
+margin-bottom:15px;
+color:#0099cc;
+}
+
+.review p{
+line-height:28px;
+}
+
+/* ===========================
+CONTACT
+=========================== */
+
+.contact{
+padding:100px 8%;
+background:#e9f8ff;
+}
+
+.contact h2{
+text-align:center;
+font-size:38px;
+margin-bottom:40px;
+color:#0099cc;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+form input,
+form textarea{
+
+padding:15px;
+margin:12px 0;
+
+border:2px solid #bde8f7;
+border-radius:10px;
+
+font-size:16px;
+
+outline:none;
+}
+
+form textarea{
+height:160px;
+resize:none;
+}
+
+form input:focus,
+form textarea:focus{
+
+border-color:#0099cc;
+
+}
+
+form button{
+
+margin-top:15px;
+
+padding:15px;
+
+background:#0099cc;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+form button:hover{
+
+background:#0077a8;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+background:#0099cc;
+
+color:white;
+
+text-align:center;
+
+padding:40px 20px;
+
+}
+
+footer h3{
+
+font-size:30px;
+margin-bottom:15px;
+
+}
+
+footer p{
+
+margin:10px 0;
+
+line-height:28px;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+padding:15px;
+
+}
+
+nav{
+
+flex-direction:column;
+
+}
+
+nav ul{
+
+margin-top:15px;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+
+}
+
+.hero{
+
+justify-content:center;
+text-align:center;
+
+}
+
+.hero-text h1{
+
+font-size:42px;
+line-height:52px;
+
+}
+
+.hero-text p{
+
+font-size:17px;
+
+}
+
+.pets,
+.services,
+.reviews,
+.contact{
+
+padding:70px 6%;
+
+}
+
+.pet-card img{
+
+height:220px;
+
+}
+
+}
